@@ -1,0 +1,24 @@
+\contentsline {chapter}{\numberline {1}The Natural Numbers}{1}{}%
+\contentsline {section}{\numberline {1.1}Operations on the Natural Numbers}{1}{}%
+\contentsline {section}{\numberline {1.2}Well Ordering \& Mathematical Induction}{1}{}%
+\contentsline {subsection}{\numberline {1.2.1}Quick Exercises}{1}{}%
+\contentsline {section}{\numberline {1.3}The Fibonacci Sequence}{1}{}%
+\contentsline {subsection}{\numberline {1.3.1}Quick Exercises}{1}{}%
+\contentsline {section}{\numberline {1.4}The Well Ordering Implies Mathematical Induction}{1}{}%
+\contentsline {section}{\numberline {1.5}The Axiomatic Method}{1}{}%
+\contentsline {chapter}{\numberline {2}The Integers}{7}{}%
+\contentsline {section}{\numberline {2.1}The Division Theorem}{7}{}%
+\contentsline {subsection}{\numberline {2.1.1}Quick Exercises}{7}{}%
+\contentsline {section}{\numberline {2.2}The Greatest Common Divisor}{8}{}%
+\contentsline {subsection}{\numberline {2.2.1}Quick Exercises}{8}{}%
+\contentsline {section}{\numberline {2.3}The GCD Identity}{8}{}%
+\contentsline {subsection}{\numberline {2.3.1}Quick Exercises}{8}{}%
+\contentsline {section}{\numberline {2.4}The Fundamental Theorem of Arithmetic}{9}{}%
+\contentsline {subsection}{\numberline {2.4.1}Quick Exercises}{9}{}%
+\contentsline {chapter}{\numberline {3}Modular Arithmetic}{17}{}%
+\contentsline {section}{\numberline {3.1}Residue Classes}{17}{}%
+\contentsline {subsection}{\numberline {3.1.1}Quick Exercises}{17}{}%
+\contentsline {section}{\numberline {3.2}Arithmetic on the Residue Classes}{17}{}%
+\contentsline {subsection}{\numberline {3.2.1}Quick Exercises}{17}{}%
+\contentsline {section}{\numberline {3.3}Properties of Modular Arithmetic}{17}{}%
+\contentsline {subsection}{\numberline {3.3.1}Quick Exercises}{17}{}%

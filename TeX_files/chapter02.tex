@@ -1,0 +1,271 @@
+\chapter{The Integers}
+\section{The Division Theorem}
+\subsection{Quick Exercises}
+\begin{enumerate}
+	\item We verify the other cases given $|b| = |a|q+r$: 
+	\begin{enumerate}[i]
+		\item Since $a<0$ and $b \geq 0$, we have $q=-q'$ and $r=r'$, so it follows that 
+		\begin{align*}
+			aq+r =& a(-q')+r'\\
+			=& (-a)q'+r'\\
+			=& |a|q'+r'\\
+			=&|b|=b \quad\text{(since $b\geq 0$)}.
+		\end{align*}
+		\item Since $a>0$ and $b \leq 0$, we have $q=-q'-1$ and $r=a-r'$, so it follows that 
+		\begin{align*}
+			aq+r=&a(-q'-1)+(a-r')\\
+			=&-aq'-a+a-r'\\
+			=&-aq'-r'\\
+			=&-(aq'+r')\\
+			=&-(|a|)q'+r'\\
+			=&-|b|=-(-b)=b \quad\text{(since $b\leq 0$)}.
+		\end{align*}\qed
+	\end{enumerate}
+\end{enumerate}
+
+\section{The Greatest Common Divisor}
+\subsection{Quick Exercises}
+\begin{enumerate}
+	\item We verify that $GCD(a,0)=|a|$ for all $a\neq 0$. Consider two cases of $a$. \begin{description}
+		\item[Case 1.] $a>0$. Then we have $a|a$ and $a|0$, so $GCD(a,0)=a=|a|$.
+		\item[Case 2.] $a<0$. Then we have $a=(-a)(-1)$ and $0=-a\cdot 0$, hence $-a|a$ and $-a|0$, so it follows that $GCD(a,0)=-a=|a|$. \qed
+	\end{description}
+\end{enumerate}
+
+\section{The GCD Identity}
+\subsection{Quick Exercises}
+\begin{enumerate}
+	\item We use Euclid's algorithm to find the linear combination of $GCD(120,27)$.
+	Then we have \begin{align*}
+		120=& 27\cdot 4+ 12\\
+		27=&  12\cdot 2 + 3\\
+		12=&3\cdot 4 + 0.
+	\end{align*}
+	Thus $GCD(120,27)=GCD(27,12)=GCD(12,3)=GCD(3,0)=3.$ Hence \begin{align*}
+		3 =& 27 - 12\cdot 2\\
+		=& 27 - (120-27\cdot 4)\cdot 2\\
+		=&27\cdot 9 + 120\cdot -2.
+	\end{align*}
+	Therefore $GCD(120,27)=27\cdot 9 + 120\cdot -2$. \qed
+	
+	\item We next confirm $S=\{ax+by\mid x,y\in\Z\}$ must contain at least one positive element. If $x=a$ and $y=b$ then $a^2,b^2\geq 0$ so $a^2+b^2>0$ and $a^2+b^2\in S$, so it follows by the Well Ordering Principle that $S$ must contain at least one positive element.	
+\end{enumerate}
+
+\newpage
+
+\section{The Fundamental Theorem of Arithmetic}
+\subsection{Quick Exercises}
+\begin{enumerate}
+	\item We prove by induction that  $a_i,b_j$ are irreducibles $x=a_1\cdots a_n = b_1\cdots b_m$ implies $n=m$ and $a_i=\pm b_i$ for $i=1,2,\dots, n$ is true.
+	\begin{proof}
+		Suppose that $n=1$. Then $a_1=b_1\cdot b_2\cdots b_m$. Then by Theorem 2.7 it follows that $a_1$ and $b_j$ are primes where $j=1,2,\dots, m$ , so by Theorem 2.6 that $a_1|b_j$, so it follows that $m=1$.
+	\end{proof}
+\end{enumerate}
+
+%\section{A Geometric Interpretation}
+%\subsection{Quick Exercises}
+
+\section*{Warm-up Exercises}
+\begin{enumerate}[a.]
+	\item Using the Division Theorem we have
+	\begin{enumerate}[i]
+		\item $-120=13\cdot -10 + 10$
+		\item $120 = 13\cdot 9 + 3$
+		\item $-120 = -13\cdot 10 + 10$
+	\end{enumerate}
+	
+	\item Using the Division Theorem 2.1 we have $$b=3q+r\quad \text{with }0\leq r < 3.$$
+	Thus the possible values are $r=0,1,2$.
+	
+	\item The possible values of $GCD(a,p)$ given $p$ is prime, we consider two cases: 
+	\begin{description}
+		\item[Case 1.] $p \not | a$. Then $GCD(a,p)=\pm 1$.
+		\item[Case 2.] $p | a $. Then from Theorem 2.6 $GCD(a,p)=\pm p$.
+	\end{description}
+	
+	\item Given $m$ is fixed and $GCD(a,m)=m$, we have $a=km$ for some $h\in\Z$.
+	
+	\item The prime factorizations are:
+	\begin{center}
+		\begin{tabular}{c c c }
+			$92=2^2\cdot 23$ & $100=2^2\cdot 5^2$ &$101=2\cdot 3\cdot 17$\\
+			$102=2\cdot 51$ & $502=2\cdot 251$ & $1002=2\cdot 3\cdot 167$
+		\end{tabular}
+	\end{center} 
+	
+	\newpage
+	
+	\item We have \begin{align*}
+		\frac{29}{15}=&\frac{11}{6}+\frac{1}{10}\\
+		\frac{11}{6}=&\frac{1}{10}\cdot 18 + \frac{1}{30}\\
+		\frac{1}{10}=&\frac{1}{30}\cdot 3 + 0.
+	\end{align*}
+	Thus the $GCD(\frac{29}{15}, \frac{11}{6})=GCD(\frac{11}{6},\frac{1}{10})=GCD(\frac{1}{10},\frac{1}{30})=GCD(\frac{1}{30},0)=\frac{1}{30}$, so its longest segment that measures both is $\frac{1}{30}$.
+	\item Euclid's algorithm makes it practical for solving the $GCD$ whereas the existential proof is easier to express in words the proof.
+\end{enumerate}
+
+\section*{Exercises}
+\begin{enumerate}
+	\item[2.]\begin{enumerate}[(a)]
+		\item We prove $GCD(a,b)|(a-b)$.
+		\begin{proof}
+			Consider $GCD(a,b)=d$. Then we have $d|a$ and $d|b$. Thus it follows that $a=dm$ and $b=dn$ for some $m,n\in\Z$. Therefore, $a-b=dm-dn=d(m-n)$ so $GCD(a,b)|(a-b)$.
+		\end{proof}
+		
+		\item Using (a) we compute $GCD(1962,1965)|(1962-1965)$, so it follows that $GCD(1962,1965)|-3$. Hence $GCD(1965,1962)=3$.
+		
+		\item Similarly, we have $GCD(1961, 1965)|(1961-1965)$, so it follows that $GCD(1961,1965) |-4$. However, note that $4\nmid 1961$, so $GCD(1961,1965)=1$.
+		
+		\item We compute exercise 1's $GCD$ with this new technique.
+		\begin{enumerate}[i]
+			\item Note that $GCD(34,21)|(34-21)$, hence $GCD(34,21)|13$. But we have $34\not | 13$, so $GCD(34,21)=1$.
+			
+			\item We have the $GCD(2424,772)|(2424-772)$, hence $GCD(2424,772)|1652$. Hence it follows $1652=413\cdot 4$, and that $4|2424$ and $4|772$, so $GCD(2424,772)=4$. 
+			
+			\item The $GCD(2007,203)|(2007-203)$ gives $GCD(2007,203)|1804$. Hence $1804=4\cdot 451$, but $451\nmid 2007$ and $4\nmid 203$, so it follows that $GCD(2007,203)=1$.
+			
+			\item We have the $GCD(3604,4770)|(4770-3604)$, so $GCD(3604,4770)|1166$, hence $1166=2\cdot 11\cdot 53$. Hence $4770|106$ and $3604|106$, so it follows that $GCD(3604,4770)=106$.
+		\end{enumerate}
+	\end{enumerate}
+	
+	\item[3.] We prove all linear combinations of $a,b$ are precisely the multiples of $GCD(a,b)$.
+	\begin{proof}
+		($\implies$) Let $a,b$ be a linear combination. Then we have $g=ax+by$ for some $x,y\in\Z$. Let $d=GCD(a,b)$. Then we have $d|a$ and $d|b$, so $a=dm$ and $b=dn$ for some $m,n\in\Z$. Therefore $g=dm+dn=d(m+n)$, so it follows that $d|g$, hence the linear combination is a multiple of the $GCD(a,b)$. ($\impliedby$) Let $k\cdot GCD(a,b)=d$ for some $k\in\Z$. Then we have $d|a$ and $d|b$, so $a=dm$ and $b=dn$ for some $m,n\in\Z$. Thus by the $GCD$ identity we have $k(ax_0+by_0)=a(kx_0)+b(ky_0)=ax+by$, which is a linear combination of $a,b$.
+	\end{proof}
+	
+	\item[4.] We prove for all $a,b\in\Z$, we have $GCD(a,b)=1$ if and only if for every $c\in\Z$, $c=ax+by$ for some $x,y\in\Z$.
+	\begin{proof}
+		($\implies$) Consider $GCD(a,b)=1$. Then using the $GCD$ identity we have $1=ax+by$, hence it follows that 
+		\begin{align*}
+			c\cdot 1 =& (ax+by)\\
+			=& c(ax)+c(by)\\
+			=& (ax)c+(by)c\quad\text{by the commutative rule}\\
+			=& a(xc)+b(yc)\quad\text{by the associative rule}\\
+			=& a(cx)+b(cy)=ax'+by'.
+		\end{align*}
+		($\impliedby$) Conversely, consider $c=ax+by$. Then by exercise 3 we have
+		$c$ to be a multiple of $GCD(a,b)$, so we have $c=c\cdot GCD(a,b)$. Thus $GCD(a,b)=1$.
+	\end{proof}
+	
+	\item[5.] We prove Theorem 2.6 that is we prove if $p$ is prime and $p|a_1\cdots a_n$, then $p|a_i$ for some $i=1,2,\dots ,n$.
+	\begin{proof}
+		By induction we assume $n=1$. Then $p|a_1$ obviously holds. Now consider that $p|a_1\cdots a_n$ implies $p|a_i$. Assume that $p|a_1\cdots a_n a_{n+1}$. Then we have $p|a_1\cdots a_n$ or $p|a_{n+1}$. Hence from our assumption $p|a_1\cdots a_n$ obviously holds. If $p|a_{n+1}$ then we have $a_{n+1}=pm$ for some $m\in\Z$. Thus it follows that $a_1\cdots a_n a_{n+1} = (a_1\cdots a_n)pm = p(ma_1\cdots a_n).$
+		Hence, it follows that $p|a_j$ for some $j=1,2,\dots,n,n+1$. Therefore, by induction $p|a_1\cdots a_n$ implies $p|a_i$.
+	\end{proof}
+	
+	\newpage
+	
+	\item[7.]\begin{enumerate}[(a)]
+		\item We show that for any $n\in\N$ there exist a run of $n$ consecative composite numbers.
+		\begin{proof}
+			Consider the following sequences of numbers $$(n+1)!+2,\dots,(n+1)!+(n+1)$$ where $n=1,2,\dots$. Then it follows that we have a number $(n+1)!+k$ where $2\leq k\leq n+1$, hence it follows that 
+			$$2\frac{(n+1)!}{k+1}\leq k\frac{(n+1)!}{k+1}\leq (n+1)\frac{(n+1)!}{k+1} $$
+			Hence, it follows that $k\frac{(n+1)!}{k+1}=k\cdot 2\cdots (k-1)(k+1)\cdots (n+1)$ is a composite number with the shown factors.
+		\end{proof}
+		
+		\item This the 5 run of consecetive numbers are $$6!+2, 6!+3, 6!+4, 6!+5, 6!+6.$$
+	\end{enumerate}
+	
+	\item[10.]\begin{enumerate}[i.]
+		\item We first show that given $a=360=2^3 3^2 5$ and $b=900=2^2 3^2 5^2$, that $GCD(a,b)=2^2 3^2 5=180$.\\
+		Answer: We have 
+		\begin{align*}
+			GCD(360,900)=& GCD(900,360)\\
+			=& GCD(360,180)\\
+			=& GCD(180,0)\\
+			=& 180=2^2 3^2 5
+		\end{align*}
+		
+		\item We prove the general case where given $a=p_1^{n_1}\cdots p_r^{n_r}$ and $b=p_1^{m_1}\dots p_r^{m_r}$ where $m_i,n_i\in\N$, we have 
+		$$GCD(a,b)=p_1^{s_1}\cdots p_r^{s_r}$$
+		where we have $s_i=\min(m_i, n_i)$.
+		\begin{proof}
+			Suppose that $GCD(a,b)=d$. Then we have $d|a$ and $d|b$. Thus it follows that $d|p_1^{n_1}\cdots p_r^{n_r}$ and that $d|p_1^{m_1}\dots p_r^{m_r}$. Hence by the prime factorisation theorem it follows that $d=p_1^{s_1}\cdots p_r^{s_r}$. Since $p_1^{n_1}\cdots p_r^{n_r}=dn$ and $p_1^{m_1}\dots p_r^{m_r}=dm$ for some $n,m\in\Z$. Since $d=p_1^{s_1}\cdots p_r^{s_r}$ is both divisible by $a,b$, we have $n=p_1^{n_1 - s_1}\cdots p_r^{n_r - s_r}$ and $m=p_1^{m_1-s_1}\cdots p_r^{m_r-s_r}$ to both be integers, so it must be that $s_i=\min(m_i, n_i)$. Therefore, $GCD(a,b)=p_1^{s_1}\cdots p_r^{s_r}$ with $s_i=\min(m_i, n_i)$.
+		\end{proof}
+		
+		\item[11.] 
+		\begin{enumerate}[i.]
+			\item We first find the $LCM(20,114)$ and $LCM(14,45)$.
+			Note that $20=2^2 5$ and $114=2\cdot 3\cdot 19$, so we have $2^2\cdot 3\cdot 5\cdot 19=1140$, hence $LCM(20,114)=1140$; similarly we have $14=2\cdot 7$ and $45=3^2 5$, so it follows that $2\cdot 3^2\cdot 5\cdot 7=630$, hence $LCM(14,45)=630$.
+			
+			\item The pattern from (i) is that if $a=p_1^{n_1}\cdots p_r^{n_r}$ and $b=p_1^{m_1}\dots p_r^{m_r}$ where $m_i,n_i\in\N$, then it follows that $$LCM(a,b)=p_1^{t_1}\cdots p_r^{t_r}$$ with $t_i=\max(m_i, n_i)$.
+			
+			\item We prove from (ii) that it holds.
+			\begin{proof}
+				Suppose that $a=p_1^{n_1}\cdots p_r^{n_r}$ and $b=p_1^{m_1}\dots p_r^{m_r}$ where $m_i,n_i\in\N$. Then we have $l=LCM(a,b)$ such taht $a|l$ and $b|l$. Thus it follows that $l=an=p_1^{n_1}\cdots p_r^{n_r}\cdot n$ and $l=bm=p_1^{m_1}\dots p_r^{m_r}\cdot m$ for some $m,n\in\N$. Hence using the prime factorisation theorem we have $l=p_1^{t_1}\cdots p_r^{t_r}$. Thus it follows that $n=p_1^{t_1-n_1}\cdots p_r^{t_r-n_r}$ and $m=p_1^{t_1-m_1}\cdots p_r^{t_r-m_r}$ are both integers. Therefore, it must be that $t_i=\max(m_i,n_i)$.
+			\end{proof}
+		\end{enumerate}
+		
+		\item[12.] 
+		\begin{enumerate}[i.]
+			\item We first prove that if $GCD(a,b)=1$ then $LCM(a,b)=ab$.
+			\begin{proof}
+				Suppose that $GCD(a,b)=1$. Then it follows that
+				\begin{align*}
+					LCM(a,b)=& 1\cdot LCM(a,b)\\
+					=& GCD(a,b)\cdot LCM(a,b)\\
+					=& (p_1^{s_1}\cdots p_r^{s_r})\cdot (p_1^{t_1}\cdots p_r^{t_r})\\
+					=&p_1^{s_1+t_1}\cdots p_r^{s_r+t_r}\\
+					=&p_1^{m_1+n_1}\cdots p_r^{m_r+n_r}\quad\text{since $m_i+n_i=\max(m_i, n_i)+\min(m_i,n_i)$}\\
+					=& (p_1^{m_1}\cdots p_r^{m_r})\cdot (p_1^{n_1}\cdots p_r^{n_r})=ab.
+				\end{align*}
+				for $a=p_1^{n_1}\cdots p_r^{n_r}$ and $b=p_1^{m_1}\dots p_r^{m_r}$ where $m_i,n_i\in\N$.
+			\end{proof}
+			
+			\item We next prove that $LCM(a,b)=\frac{ab}{GCD(a,b)}$.
+			\begin{proof}
+				We have $s_i=\min(m_i, n_i)$ and $t_i=\max(m_i, n_i)$, hence
+				\begin{align*}
+					ab=&(p_1^{m_1}\cdots p_r^{m_r})\cdot (p_1^{n_1}\cdots p_r^{n_r})\\
+					=& p_1^{m_1+n_1}\cdots p_r^{m_r+n_r}\\
+					=& p_1^{s_1+t_1}\cdots p_r^{s_r+t_r}\quad\text{since $m_i+n_i=s_i+t_i$}\\
+					=& (p_1^{s_1}\cdots p_r^{s_r})\cdot (p_1^{t_1}\cdots p_r^{t_r})= GCD(a,b)\cdot LCM(a,b).
+				\end{align*}
+				Therefore, it follows that $LCM(a,b)=\frac{ab}{GCD(a,b)}$.
+			\end{proof}
+		\end{enumerate}
+	\end{enumerate}
+	
+	\item[13.]  We prove that if $m$ is a common multiple of both $a$ and $b$ then $LCM(a,b)|m$.
+	\begin{proof}
+		Suppose that $m$ is a common multiple of $a$ and $b$. Then we have $a|m$ and $b|m$, so it follows that $m=ah$ and $m=bk$ for some $h,k\in\Z$. Then it follows from question 12 that $ab=LCM(a,b)\cdot GCD(a,b)$, so it follows that $m=(ab)\cdot h\cdot k=(LCM(a,b)\cdot GCD(a,b))\cdot h\cdot k=LCM(a,b)\cdot (GCD(a,b)\cdot h\cdot k)$. Therefore, we have $LCM(a,b)|m$.
+	\end{proof}
+	
+	\item[14.] We prove that $\sqrt{2}$ is irrational.
+	\begin{proof}
+		Suppose otherwise, so $\sqrt{2}$ is rational. Then we have $\sqrt{2}=\frac{a}{b}$ such that $a,b$ are irreducibles. Hence it follows that
+		\begin{align*}
+			2=&\frac{a^2}{b^2},\\
+			2b^2=a^2.
+		\end{align*}
+		Thus if $a^2$ is even so is $a$. Thus if $a=2k$ for some $k\in\Z$ then we have $2b^2=a^2=(2k)^2=4k^2$, so $b^2=2k^2$. However, this meant $a$ and $b$ are both even, which are not irreducibles. Therefore, this contradicts our assumption so $\sqrt{2}$ is irrational.
+	\end{proof}
+	
+	\item[17.]
+	\begin{enumerate}[(a)]
+		\item Given our function
+		\begin{algorithmic}
+			\Function{gcd}{a,b}
+				\If{b=0}\State $gcd\gets a$
+				\Else\State $gcd\gets gcd(b, a\mod b)$
+			\EndIf
+			\EndFunction
+		\end{algorithmic}
+		We implement that in Scheme code for $GCD(2424,772)$
+		\newpage
+
+		\item Next given our extended function for $EXTGCD(285,255)$, then $EXTGCD(424, 772)$
+			\begin{algorithmic}
+			\Procedure{extgcd}{a,b,g,x,y}
+			\If{b=0}\State $g\gets a; x\gets 1;y\gets 0$
+			\Else\State $extgcd(b, a\mod b, g, x, y);$
+				\State $temp\gets y;$
+				\State $y\gets x-\floor{\frac{a}{b}}y;$
+				\State $x\gets temp$
+			\EndIf
+			\EndProcedure
+		\end{algorithmic}
+		We implement that in Scheme code for $GCD(2424,772)$ and $GCD(285,255)$.
+	\end{enumerate}
+\end{enumerate}
+

@@ -1,0 +1,110 @@
+\chapter{The Natural Numbers}
+\section{Operations on the Natural Numbers}
+
+\section{Well Ordering \& Mathematical Induction}
+\subsection{Quick Exercises}
+\begin{enumerate}
+	\item We say that the set $X=\{n\in\N\mid n^2=1+3+\cdots+(2n-1)\}$.
+\end{enumerate}
+
+\section{The Fibonacci Sequence}
+\subsection{Quick Exercises}
+\begin{enumerate}
+	\item We verify $a_{n+1}\leq 2a_n$ for $n=1,2$, so
+	\begin{align*}
+		a_2=&1\leq 2=2\cdot 1=2a_1;\\
+		a_3=&a_2+a_1=1+1=2\leq 2\cdot 1=2a_2.
+	\end{align*}
+\end{enumerate}
+
+\section{The Well Ordering Implies Mathematical Induction}
+
+\section{The Axiomatic Method}
+
+\newpage
+
+\section*{Warm-up Exercises}
+\begin{enumerate}[a.]
+	\item For $\Z$ we are able to do subtraction from $\N$; while for $\Q$ we are able to do division from $\Z$.
+	
+	\item Because $\Z, \Q$ are not subsets of $\N$, so they don't imply induction.
+	
+	\item If we knock down the first domino, then we knock down the $n-th$ domino. Thus by induction we knock down the $n+1-th$ domino, which means we knock down all dominoes in $\N$.
+	
+	\item We take a finite set of $X\subseteq\Q$ we can have a function $f(X)\subseteq\N$ just by mapping each element to be $f(x_i)=i$ for all $i=1,2,\dots n$. Thus such a finite set is well-ordered.
+\end{enumerate}
+
+\newpage
+
+\section*{Exercises}
+\begin{enumerate}
+	\item We prove by induction $1+2+\cdots +n=\frac{n(n+1)}{2}$.
+	\begin{proof}
+		We have $1=\frac{1\cdot 2}{2}$ obviously holds. Now suppose that $1+2+\cdots +n=\frac{n(n+1)}{2}$ holds. Then we have 
+		\begin{align*}
+			1+2+\cdots +n+(n+1)=&\frac{n(n+1)}{2}+(n+1)\\
+			=&\frac{n^2+n+2n+2}{2}\\
+			=&\frac{(n+1)(n+2)}{2}.
+		\end{align*}
+	\end{proof}
+
+	\item[3.] Note that we assume $|x+y|\leq |x|+|y|$ holds. We prove that $$|x_1+x_2+\cdots +x_n|\leq |x_1|+|x_2|+\cdots +|x_n|.$$
+	\begin{proof}
+		Note that $n=1$ obviously holds while $|x_1+x_2|\leq |x_1|+|x_2|$ holds via our assumption. Suppose that $$|x_1+x_2+\cdots +x_n|\leq |x_1|+|x_2|+\cdots +|x_n|.$$ Then we have 
+		\begin{align*}
+			|x_1+x_2+\cdots +x_n+x_{n+1}|=& |(x_1+x_2+\cdots +x_n)+x_{n+1}|\\
+			\leq & |x_1+x_2+\cdots +x_n| + |x_{n+1}|\\
+			\leq & (|x_1|+|x_2|+\cdots +|x_n|)+ |x_{n+1}|\\
+			=& |x_1|+|x_2|+\cdots +|x_n|+ |x_{n+1}|.
+		\end{align*}
+	\end{proof}
+	
+	\item[5.] We prove that $2^n < n!$ for all $n\geq 4.$
+	\begin{proof}
+		Note that when $n=4$ it immediately follows that $16=2^4 < 24 = 4!$ Now suppose that $2^n < n!$ holds for all $n>4$. Then we have 
+		\begin{align*}
+			2^{n+1}=2^n 2 < n!\cdot 2 < n!\cdot n = (n+1)!.
+		\end{align*}
+	\end{proof}
+	
+	\item[8.] We prove that $\frac{1}{1\cdot 2}+\frac{1}{2\cdot 3}+\cdots \frac{1}{n(n+1)}=\frac{n}{n+1}$.
+	\begin{proof}
+		Note that $n=1$ shows that $\frac{1}{1\cdot 2}=\frac{1}{2}$. Now suppose that $$\frac{1}{1\cdot 2}+\frac{1}{2\cdot 3}+\cdots \frac{1}{n(n+1)}=\frac{n}{n+1}.$$
+		Then it follows that
+		\begin{align*}
+			\frac{1}{1\cdot 2}+\frac{1}{2\cdot 3}+\cdots\frac{1}{n(n+1)}+\frac{1}{(n+1)(n+2)}=&\frac{n}{n+1}+\frac{1}{(n+1)(n+2)}\\
+			=&\frac{n(n+2)+1}{(n+1)(n+2)}\\
+			=&\frac{(n+1)^2}{(n+1)(n+2)}\\
+			=&\frac{n+1}{n+2}=\frac{n+1}{(n+1)+1}.
+		\end{align*}
+	\end{proof}
+	
+	\item[10.]
+	Given the following verticies and lines.
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.7\linewidth]{Images/Question10}
+	\end{figure}
+	We prove by induction that the $n$ number of points requires $\frac{n(n-1)}{2}$ lines to complete the graph.
+	\begin{proof}
+		If $n=3$ then we have $\frac{3\cdot 2}{2}=3$ lines, which is a triangle in our diagram. In addition, at $n=4$ we have $\frac{4\cdot 3}{2}=6$ lines, which is the square with two diagonals at opposite points. Finally, at $n=5$ we have $\frac{5\cdot 4}{2}=10$ lines, which is the pentagon with their opposite points being joined. Now suppose that for $n>5$ points we have $\frac{n(n-1)}{2}$ lines. Then for $n+1$ points we have $n$ more lines given so
+		\begin{align*}
+			\frac{n(n-1)}{2}+n=&\frac{n(n-1)+2n}{2}\\
+			=&\frac{n^2-n+2n}{2}\\
+			=&\frac{n^2+n}{2}=\frac{(n+1)n}{2}.
+		\end{align*}
+	\end{proof}
+	
+	\item[15.] \textit{Answer:} This is false as while one cow on its own is one colour the moment $n>1$ assumes to satisfy the inductive step, which is $n>1$ cows have the same colour, we must show that $n+1$, without any removal, must all have the same colour. 
+	
+	\item[16.] We prove the converse, that is the Principle of Mathematical induction implies the Well-ordering Principle.
+	\begin{proof}
+		Suppose that Principle of Mathematical induction holds. Then the set $X\subseteq\N$ satisfies if $1\in X$ and $k\in X$ implies $n\in X$ for all $k < n$, then $X=\N$. Assume that the set $A\subseteq\N$ is nonempty. Then we have some element that is $a\in A$. Thus by the Principle of Mathematical $a=1$ or $a\in [k,n]$, hence there is a least element in the set $A\subseteq\N$.
+	\end{proof}
+	
+	\item[17.] We prove that the Principle of Mathematical Induction holds if and only if the Strong Principle of Mathematical Induction does.
+	\begin{proof}
+		($\implies$) We assume that the Principle of Mathematical Induction holds. Then the set $X\subseteq\N$ satisfies if $1\in X$ and $k\in X$ implies $n\in X$ for all $k<n$, then $X=\N$. Now suppose that $1\in X$ and that $n>1$ and $n-1\in X$ implies $n\in X$ Then if $k=n-1$ it follows that $X=\N$.  ($\impliedby$) Now suppose that the Strong Principle of Mathematical Induction holds. Then if $1\in X$, and $n>1$ and $n-1\in X$ implies $n\in X$, then $X=\N$.
+	\end{proof}
+\end{enumerate}
+

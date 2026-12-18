@@ -1,0 +1,16 @@
+#lang sicp
+
+;Exercise 17(a)
+(define (gcd a b)
+  (if (= b 0)
+      a
+      (gcd b (modulo a b))))
+
+(gcd 2424 772)
+
+;Exercise 17(b)
+(define (extgcd a b g x y)
+  (if (= b 0)
+      (list a 1 0)
+      (extgcd b (modulo a b) g x y)
+      
